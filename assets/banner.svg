@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="100%" height="240" role="img" aria-label="YouTube Clone Studio">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff0033">
+        <animate attributeName="stop-color" values="#ff0033;#ff8400;#6366f1;#ff0033" dur="8s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#ff8400">
+        <animate attributeName="stop-color" values="#ff8400;#fecc33;#ff3d7f;#ff8400" dur="8s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#6366f1">
+        <animate attributeName="stop-color" values="#6366f1;#22c55e;#ff0033;#6366f1" dur="8s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+    <linearGradient id="waveShade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18" />
+      <stop offset="50%" stop-color="#fecc33" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.12" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="240" rx="22" fill="url(#bgGrad)" />
+
+  <!-- Animated Floating Glow Circles -->
+  <circle cx="150" cy="70" r="56" fill="#ffffff" opacity="0.12">
+    <animate attributeName="cy" values="70;48;70" dur="5s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="1030" cy="85" r="72" fill="#fecc33" opacity="0.16">
+    <animate attributeName="cy" values="85;110;85" dur="6.5s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="880" cy="44" r="22" fill="#ffffff" opacity="0.22">
+    <animate attributeName="cx" values="880;915;880" dur="7s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Animated Bottom Wave -->
+  <path fill="url(#waveShade)" d="M0,165 C220,215 420,120 650,170 C880,220 1050,140 1200,175 L1200,240 L0,240 Z">
+    <animate attributeName="d"
+      values="M0,165 C220,215 420,120 650,170 C880,220 1050,140 1200,175 L1200,240 L0,240 Z;
+              M0,180 C240,125 460,210 680,155 C900,115 1060,200 1200,160 L1200,240 L0,240 Z;
+              M0,165 C220,215 420,120 650,170 C880,220 1050,140 1200,175 L1200,240 L0,240 Z"
+      dur="6s" repeatCount="indefinite" />
+  </path>
+
+  <!-- Pulsing Play Badge -->
+  <g transform="translate(566, 26)">
+    <rect width="68" height="44" rx="12" fill="#111827" fill-opacity="0.88" stroke="#fecc33" stroke-width="2">
+      <animateTransform attributeName="transform" type="scale" values="1;1.06;1" dur="2.4s" repeatCount="indefinite" additive="sum" />
+    </rect>
+    <polygon points="28,13 28,31 45,22" fill="#fecc33" />
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="600" y="118" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.5">
+    YouTube Clone Studio
+  </text>
+  <text x="600" y="156" text-anchor="middle" fill="#fffbeb" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="18" font-weight="600">
+    Animated Dark &amp; Light UI • Live Search &amp; Chips • Theater Modal Player
+  </text>
+</svg>

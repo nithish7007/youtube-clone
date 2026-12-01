@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 10" width="100%" height="10" role="img" aria-label="Rainbow Divider">
+  <defs>
+    <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff0033">
+        <animate attributeName="stop-color" values="#ff0033;#fecc33;#38bdf8;#ff0033" dur="4s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#ff8400">
+        <animate attributeName="stop-color" values="#ff8400;#22c55e;#8b5cf6;#ff8400" dur="4s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#6366f1">
+        <animate attributeName="stop-color" values="#6366f1;#ff0033;#fecc33;#6366f1" dur="4s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="4" y="3" rx="2" fill="url(#divGrad)" />
+</svg>

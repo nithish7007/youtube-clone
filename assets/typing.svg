@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 64" width="880" height="64" role="img" aria-label="Animated Features">
+  <defs>
+    <linearGradient id="pillBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff0033" />
+      <stop offset="50%" stop-color="#ff8400" />
+      <stop offset="100%" stop-color="#6366f1" />
+    </linearGradient>
+  </defs>
+
+  <rect x="6" y="6" width="868" height="52" rx="26" fill="#0f172a" stroke="url(#pillBorder)" stroke-width="2.5" />
+
+  <text x="440" y="38" text-anchor="middle" fill="#fecc33" font-family="Consolas, Monaco, monospace" font-size="17" font-weight="700" opacity="1">
+    Responsive Animated YouTube Clone • Dark &amp; Light Studio Modes
+    <animate attributeName="opacity" values="1;1;0;0;0;0;0;0;1" dur="9s" repeatCount="indefinite" />
+  </text>
+
+  <text x="440" y="38" text-anchor="middle" fill="#38bdf8" font-family="Consolas, Monaco, monospace" font-size="17" font-weight="700" opacity="0">
+    Instant Live Search &amp; Category Filter Chips Across 12 Videos
+    <animate attributeName="opacity" values="0;0;0;1;1;0;0;0;0" dur="9s" repeatCount="indefinite" />
+  </text>
+
+  <text x="440" y="38" text-anchor="middle" fill="#ff8400" font-family="Consolas, Monaco, monospace" font-size="17" font-weight="700" opacity="0">
+    Interactive Theater Modal Player &amp; Hover Zoom Glow Cards
+    <animate attributeName="opacity" values="0;0;0;0;0;0;1;1;0" dur="9s" repeatCount="indefinite" />
+  </text>
+</svg>

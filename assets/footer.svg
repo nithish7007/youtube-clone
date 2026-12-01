@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 95" width="100%" height="95" role="img" aria-label="Footer Wave">
+  <defs>
+    <linearGradient id="footGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="50%" stop-color="#ff8400" />
+      <stop offset="100%" stop-color="#ff0033" />
+    </linearGradient>
+  </defs>
+  <path fill="url(#footGrad)" d="M0,40 C260,85 520,5 820,50 C1020,80 1120,25 1200,45 L1200,95 L0,95 Z">
+    <animate attributeName="d"
+      values="M0,40 C260,85 520,5 820,50 C1020,80 1120,25 1200,45 L1200,95 L0,95 Z;
+              M0,55 C280,10 540,85 840,35 C1040,10 1130,65 1200,35 L1200,95 L0,95 Z;
+              M0,40 C260,85 520,5 820,50 C1020,80 1120,25 1200,45 L1200,95 L0,95 Z"
+      dur="6s" repeatCount="indefinite" />
+  </path>
+</svg>
