@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YouTube Clone — Animated Studio Edition</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/general.css" />
+  <link rel="stylesheet" href="styles/header.css" />
+  <link rel="stylesheet" href="styles/video.css" />
+  <link rel="stylesheet" href="styles/sidebar.css" />
+</head>
+<body>
+  <div class="top-rainbow-bar" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="left-section">
+      <img class="hamburger-menu" src="icon/hamburger-menu.svg" alt="Menu" />
+      <img class="youtube-logo" src="icon/youtube-logo.svg" alt="YouTube" />
+    </div>
+
+    <div class="middle-section">
+      <input id="searchInput" class="search-bar" type="text" placeholder="Search videos or channels..." />
+      <button class="search-button" type="button">
+        <img class="search-icon" src="icon/search.svg" alt="Search" />
+        <div class="tooltip">Search</div>
+      </button>
+      <button class="voice-search-button" type="button">
+        <img class="voice-search-icon" src="icon/voice-search-icon.svg" alt="Voice Search" />
+        <div class="tooltip">Search with your voice</div>
+      </button>
+    </div>
+
+    <div class="right-section">
+      <button type="button" id="themeToggleBtn" class="theme-toggle-btn">☀️ Light</button>
+      <div class="upload-icon-container">
+        <img class="upload-icon" src="icon/upload.svg" alt="Create" />
+        <div class="tooltip">Create</div>
+      </div>
+      <div class="youtube-apps-container">
+        <img class="youtube-apps-icon" src="icon/youtube-apps.svg" alt="Apps" />
+        <div class="tooltip">YouTube Apps</div>
+      </div>
+      <div class="notifications-icon-container">
+        <img class="notifications-icon" src="icon/notifications.svg" alt="Notifications" />
+        <div class="notifications-count">3</div>
+        <div class="tooltip">Notifications</div>
+      </div>
+      <img class="current-user-picture" src="channel-picture/my-channel.jpg" alt="Profile" />
+    </div>
+  </header>
+
+  <!-- Category Filter Chips -->
+  <div class="chips-bar" role="tablist" aria-label="Video Categories">
+    <button type="button" class="chip-btn active" data-chip="all">All Videos</button>
+    <button type="button" class="chip-btn" data-chip="motivation">🔥 Motivation</button>
+    <button type="button" class="chip-btn" data-chip="discipline">⚡ Discipline</button>
+    <button type="button" class="chip-btn" data-chip="success">🏆 Success</button>
+    <button type="button" class="chip-btn" data-chip="routine">🌅 Daily Routine</button>
+    <button type="button" class="chip-btn" data-chip="stoic">🧠 Stoic Mindset</button>
+  </div>
+
+  <!-- Sidebar -->
+  <aside class="side-bar">
+    <div class="sidebar-link active"><img src="icon/home.svg" alt="Home" /><div>Home</div></div>
+    <div class="sidebar-link"><img src="icon/explore.svg" alt="Explore" /><div>Explore</div></div>
+    <div class="sidebar-link"><img src="icon/subscriptions.svg" alt="Subscriptions" /><div>Subscriptions</div></div>
+    <div class="sidebar-link"><img src="icon/originals.svg" alt="Originals" /><div>Originals</div></div>
+    <div class="sidebar-link"><img src="icon/youtube-music.svg" alt="YouTube Music" /><div>YouTube Music</div></div>
+    <div class="sidebar-link"><img src="icon/library.svg" alt="Library" /><div>Library</div></div>
+  </aside>
+
+  <!-- Video Feed Grid -->
+  <main class="video-grid">
+    <div class="video-preview">
+      <div class="thumbnail-row">
+        <a href="https://www.youtube.com/watch?v=eBSeCp__xhI"><img class="thumbnail" src="thumbnail/thumbnail-1.jpg" alt="Video 1" /></a>
+        <div class="video-time">14:58</div>
+      </div>
+      <div class="video-info-grid">
+        <div class="channel-picture"><a href="https://www.youtube.com/@mindmotivationcoaching"><img class="profile-picture" src="channel-picture/channel-1.jpeg" alt="Channel 1" /></a></div>
+        <div class="video-info">
+          <p class="video-title">FOCUS ON YOURSELF NOT OTHERS (motivational video)</p>
+          <p class="video-author">Mind Motivation Coaching</p>
+          <p class="video-stats">10M Views &#183; 3 years ago</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="video-preview">
+      <div class="thumbnail-row">
+        <a href="https://www.youtube.com/watch?v=26U_seo0a1g"><img class="thumbnail" src="thumbnail/thumbnail-2.jpg" alt="Video 2" /></a>
+        <div class="video-time">5:57</div>
+      </div>
+      <div class="video-info-grid">
+        <div class="channel-picture"><a href="https://www.youtube.com/@TheMiro0r"><img class="profile-picture" src="channel-picture/channel-2.jpeg" alt="Channel 2" /></a></div>
+        <div class="video-info">
+          <p class="video-title">All copyrights go to their respective owners. Help me caption &amp; translate this</p>
+          <p class="video-author">Mateusz M</p>
+          <p class="video-stats">49M views &#183; 10 years ago</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="video-preview">
+      <div class="thumbnail-row">
+        <a href="https://www.youtube.com/watch?v=ERClHCOF14c"><img class="thumbnail" src="thumbnail/thumbnail-3.jpeg" alt="Video 3" /></a>
+        <div class="video-time">3:08</div>
+      </div>
+      <div class="video-info-grid">
+        <div class="channel-picture"><a href="https://www.youtube.com/@BenLionelScott"><img class="profile-picture" src="channel-picture/channel-3.jpeg" alt="Channel 3" /></a></div>
+        <div class="video-info">
+          <p class="video-title">Crazy Tik Toks Taken Moments Before DISASTER</p>
+          <p class="video-author">SSSniperWolf</p>
+          <p class="video-stats">12M views &#183; 1 year ago</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="video-preview">
+      <div class="thumbnail-row">
+        <a href="https://www.youtube.com/watch?v=wzDNK7XaK2Q"><img class="thumbnail" src="thumbnail/thumbnail-4.webp" alt="Video 4" /></a>
+        <div class="video-time">32:16</div>
+      </div>
+      <div class="video-info-grid">
+        <div class="channel-picture"><a href="https://www.youtube.com/@AlexKaltsMotivation"><img class="profile-picture" src="channel-picture/channel-4.jpeg" alt="Channel 4" /></a></div>
+        <div class="video-info">
+          <p class="video-title">LISTEN TO THIS EVERYDAY AND CHANGE YOUR LIFE - Motivational Speech Compilation</p>
+          <p class="video-author">AlexKaltsMotivation</p>
+          <p class="video-stats">1.1M views &#183; 1 year ago</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="video-preview">
+      <div class="thumbnail-row">
+        <a href="https://www.youtube.com/watch?v=8Sm0A1IQZNY"><img class="thumbnail" src="thumbnail/thumbnail-5.webp" alt="Video 5" /></a>
+        <div class="video-time">1:24:23</div>
+      </div>
+      <div class="video-info-grid">
+        <div class="channel-picture"><a href="https://www.youtube.com/@TheGrowthParadoxYT"><img class="profile-picture" src="channel-picture/channel-5.jpeg" alt="Channel 5" /></a></div>
+        <div class="video-info">
+          <p class="video-title">The Growth Paradox</p>
+          <p class="video-author">The Growth Paradox</p>
+          <p class="video-stats">1.7M views &#183; 3 months ago</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="video-preview">
+      <div class="thumbnail-row">
+        <a href="https://www.youtube.com/watch?v=VfNCUm7_FMU"><img class="thumbnail" src="thumbnail/thumbnail-6.webp" alt="Video 6" /></a>
+        <div class="video-time">8:10</div>
+      </div>
+      <div class="video-info-grid">
+        <div class="channel-picture"><a href="https://www.youtube.com/@ZenVoice22"><img class="profile-picture" src="channel-picture/channel-6.jpeg" alt="Channel 6" /></a></div>
+        <div class="video-info">
+          <p class="video-title">If You Have No Discipline, You Will Stay Weak Forever</p>
+          <p class="video-author">ZenVoice</p>
+          <p class="video-stats">684k views &#183; 2 months ago</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="video-preview">
+      <div class="thumbnail-row">
+        <a href="https://www.youtube.com/watch?v=-HOJtL-t298"><img class="thumbnail" src="thumbnail/thumbnail-7.webp" alt="Video 7" /></a>
+        <div class="video-time">4:44</div>
+      </div>
+      <div class="video-info-grid">
+        <div class="channel-picture"><a href="https://www.youtube.com/@officialRelentx"><img class="profile-picture" src="channel-picture/channel-7.jpg" alt="Channel 7" /></a></div>
+        <div class="video-info">
+          <p class="video-title">How to Change Your Life in 1 Week</p>
+          <p class="video-author">RelentX</p>
+          <p class="video-stats">182K Views &#183; 2 months ago</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="video-preview">
+      <div class="thumbnail-row">
+        <a href="https://www.youtube.com/watch?v=0Kc7pPJ61Mc"><img class="thumbnail" src="thumbnail/thumbnail-8.jpg" alt="Video 8" /></a>
+        <div class="video-time">5:57</div>
+      </div>
+      <div class="video-info-grid">
+        <div class="channel-picture"><a href="https://www.youtube.com/@Brief.Eternity"><img class="profile-picture" src="channel-picture/channel-8.jpeg" alt="Channel 8" /></a></div>
+        <div class="video-info">
+          <p class="video-title">The PERFECT Daily Routine for Self-Improvement</p>
+          <p class="video-author">Brief Eternity</p>
+          <p class="video-stats">277k views &#183; 1 month ago</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="video-preview">
+      <div class="thumbnail-row">
+        <a href="https://www.youtube.com/watch?v=vJN-S79OMDg"><img class="thumbnail" src="thumbnail/thumbnail-9.jpeg" alt="Video 9" /></a>
+        <div class="video-time">5:01</div>
+      </div>
+      <div class="video-info-grid">
+        <div class="channel-picture"><a href="https://www.youtube.com/@Thewordytales"><img class="profile-picture" src="channel-picture/channel-9.jpeg" alt="Channel 9" /></a></div>
+        <div class="video-info">
+          <p class="video-title">The Power of Silence | Be silent and Get Success | English Story | Wordy Tales</p>
+          <p class="video-author">The Wordy Tales</p>
+          <p class="video-stats">42K views &#183; 1 month ago</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="video-preview">
+      <div class="thumbnail-row">
+        <a href="https://www.youtube.com/watch?v=phepsJ31BEo"><img class="thumbnail" src="thumbnail/thumbnail-10.jpg" alt="Video 10" /></a>
+        <div class="video-time">1:14</div>
+      </div>
+      <div class="video-info-grid">
+        <div class="channel-picture"><a href="https://www.youtube.com/@TheRisewithin-b4e"><img class="profile-picture" src="channel-picture/channel-10.jpeg" alt="Channel 10" /></a></div>
+        <div class="video-info">
+          <p class="video-title">Do THIS and You Will Be UNBEATABLE!</p>
+          <p class="video-author">The Rise within</p>
+          <p class="video-stats">53K views &#183; 1 month ago</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="video-preview">
+      <div class="thumbnail-row">
+        <a href="https://www.youtube.com/watch?v=QkCa--fyGjA"><img class="thumbnail" src="thumbnail/thumbnail-11.webp" alt="Video 11" /></a>
+        <div class="video-time">10:45</div>
+      </div>
+      <div class="video-info-grid">
+        <div class="channel-picture"><a href="https://www.youtube.com/@ShiftToStoic"><img class="profile-picture" src="channel-picture/channel-11.jpeg" alt="Channel 11" /></a></div>
+        <div class="video-info">
+          <p class="video-title">YOU VS YOU — Stoic Mindset</p>
+          <p class="video-author">Stoic Shift</p>
+          <p class="video-stats">4.1M views &#183; 7 months ago</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="video-preview">
+      <div class="thumbnail-row">
+        <a href="https://www.youtube.com/watch?v=svDiqqnGCeU"><img class="thumbnail" src="thumbnail/thumbnail-12.webp" alt="Video 12" /></a>
+        <div class="video-time">9:04</div>
+      </div>
+      <div class="video-info-grid">
+        <div class="channel-picture"><a href="https://www.youtube.com/@motiversity"><img class="profile-picture" src="channel-picture/channel-12.jpeg" alt="Channel 12" /></a></div>
+        <div class="video-info">
+          <p class="video-title">WORK HARD IN SILENCE, SHOCK THEM WITH YOUR SUCCESS - Motivational Speech</p>
+          <p class="video-author">Motiversity</p>
+          <p class="video-stats">7.2M views &#183; 3 years ago</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Interactive Video Modal -->
+  <div class="player-modal" id="playerModal" role="dialog" aria-modal="true" aria-labelledby="modalVideoTitle">
+    <div class="player-card">
+      <div class="player-frame-wrap">
+        <iframe id="playerIframe" allow="autoplay; encrypted-media" allowfullscreen title="YouTube Video Player"></iframe>
+      </div>
+      <div class="player-meta">
+        <div>
+          <h3 id="modalVideoTitle" style="margin: 0 0 4px; font-size: 16px;">Video Title</h3>
+          <span id="modalVideoChannel" style="font-size: 13px; color: #94a3b8;">Channel</span>
+        </div>
+        <div style="display: flex; gap: 10px;">
+          <a id="modalExternalLink" href="#" target="_blank" rel="noopener noreferrer" class="modal-btn">Watch on YouTube ↗</a>
+          <button type="button" id="modalCloseBtn" class="modal-btn modal-close">Close ✕</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
